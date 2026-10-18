@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468567542264664067",
+    "conversation_id": "2109276181300388215",
+    "created_at": "2026-10-12T02:02:19.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T03:02:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109464651142660454"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1757688141664948224",
+          "start": 0,
+          "username": "LLLLLANCHY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109464651142660454",
+    "in_reply_to_user_id": "1757688141664948224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109331592053506548",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LLLLLANCHY 谢谢老大🥰🥰"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468567542264664067",
+        "conversation_id": "2109276181300388215",
+        "created_at": "2026-10-12T02:02:19.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T03:02:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109464651142660454"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1757688141664948224",
+              "start": 0,
+              "username": "LLLLLANCHY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109464651142660454",
+        "in_reply_to_user_id": "1757688141664948224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109331592053506548",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LLLLLANCHY 谢谢老大🥰🥰"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757688141664948224",
+        "conversation_id": "2109276181300388215",
+        "created_at": "2026-10-11T17:13:35.000Z",
+        "display_text_range": [
+          13,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T18:13:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109331592053506548"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1468567542264664067",
+              "start": 0,
+              "username": "Angelica_zj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109331592053506548",
+        "in_reply_to_user_id": "1468567542264664067",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109276181300388215",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Angelica_zj お誕生日おめでとう!"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-08T13:06:19.000Z",
+        "description": "不画画了，专心做平面牛马中/ 请叫我小九，我爱你们 / shtwt发布均为库存，积极疗愈中 / 盗图死妈 / 祝各位生活顺利",
+        "id": "1468567542264664067",
+        "is_identity_verified": false,
+        "location": "暗黑螺旋女巫城堡🏰🪄💀",
+        "most_recent_tweet_id": "2109464651142660454",
+        "name": "火星电子女巫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468567542264664067/1678714146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1634950497428971521/J5dGey3U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24962,
+          "following_count": 1049,
+          "like_count": 15081,
+          "listed_count": 39,
+          "media_count": 1635,
+          "tweet_count": 17874
+        },
+        "url": "",
+        "username": "Angelica_zj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T08:48:13.000Z",
+        "description": "🇭🇰/🚫AI/未授权使用/未授权转载/\n/会发画/画室佬/\n/大号已经飞升/正常交流可/\n极端人士请离开\n飞升处：@8wRb7（已转生）/@ChandaPras89332（已飞升）/@laudigfris66866（已飞升）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 57,
+                "username": "8wRb7"
+              },
+              {
+                "end": 85,
+                "start": 69,
+                "username": "ChandaPras89332"
+              },
+              {
+                "end": 107,
+                "start": 91,
+                "username": "laudigfris66866"
+              }
+            ]
+          }
+        },
+        "id": "1757688141664948224",
+        "is_identity_verified": false,
+        "location": "SIDE 4殖民卫星/也有可能在阿克西斯（）",
+        "most_recent_tweet_id": "2109332815074796024",
+        "name": "xinm",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757688141664948224/1781068481",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064577033351675904/h-thQq2h_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 76,
+          "following_count": 490,
+          "like_count": 4272,
+          "listed_count": 2,
+          "media_count": 544,
+          "tweet_count": 5486
+        },
+        "url": "",
+        "username": "LLLLLANCHY",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

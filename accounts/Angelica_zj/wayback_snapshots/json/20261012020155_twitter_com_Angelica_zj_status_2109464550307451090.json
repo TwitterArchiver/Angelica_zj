@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468567542264664067",
+    "conversation_id": "2109276181300388215",
+    "created_at": "2026-10-12T02:01:55.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T03:01:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109464550307451090"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1758428820045189120",
+          "start": 0,
+          "username": "ysovo114514"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109464550307451090",
+    "in_reply_to_user_id": "1758428820045189120",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109302580962836569",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ysovo114514 谢谢呀"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2109302580962836569].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2109302580962836569",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2109302580962836569"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468567542264664067",
+        "conversation_id": "2109276181300388215",
+        "created_at": "2026-10-12T02:01:55.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T03:01:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109464550307451090"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1758428820045189120",
+              "start": 0,
+              "username": "ysovo114514"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109464550307451090",
+        "in_reply_to_user_id": "1758428820045189120",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109302580962836569",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ysovo114514 谢谢呀"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-08T13:06:19.000Z",
+        "description": "不画画了，专心做平面牛马中/ 请叫我小九，我爱你们 / shtwt发布均为库存，积极疗愈中 / 盗图死妈 / 祝各位生活顺利",
+        "id": "1468567542264664067",
+        "is_identity_verified": false,
+        "location": "暗黑螺旋女巫城堡🏰🪄💀",
+        "most_recent_tweet_id": "2109464550307451090",
+        "name": "火星电子女巫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468567542264664067/1678714146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1634950497428971521/J5dGey3U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24962,
+          "following_count": 1049,
+          "like_count": 15081,
+          "listed_count": 39,
+          "media_count": 1635,
+          "tweet_count": 17872
+        },
+        "url": "",
+        "username": "Angelica_zj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T09:51:25.000Z",
+        "description": "经常性emo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "arcaea.lowiro.com/zh",
+                "end": 23,
+                "expanded_url": "https://arcaea.lowiro.com/zh",
+                "start": 0,
+                "url": "https://t.co/ntJmNEQkXg"
+              }
+            ]
+          }
+        },
+        "id": "1758428820045189120",
+        "is_identity_verified": false,
+        "location": "🇨🇳 距离你1m",
+        "most_recent_tweet_id": "2102183134905458814",
+        "name": "压抑的艾斯比",
+        "pinned_tweet_id": "2093995736937779695",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758428820045189120/1782060571",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094778371603644416/Xnn-QK9f_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 405,
+          "following_count": 428,
+          "like_count": 19859,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 16811
+        },
+        "url": "https://t.co/ntJmNEQkXg",
+        "username": "ysovo114514",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
