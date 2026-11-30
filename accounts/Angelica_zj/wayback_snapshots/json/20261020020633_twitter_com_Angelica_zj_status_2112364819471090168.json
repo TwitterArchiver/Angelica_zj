@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468567542264664067",
+    "conversation_id": "2112149479898169714",
+    "created_at": "2026-10-20T02:06:33.000Z",
+    "display_text_range": [
+      17,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T03:06:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112364819471090168"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1458809782341881858",
+          "start": 0,
+          "username": "RNfRzwgGZkw2Ss1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112364819471090168",
+    "in_reply_to_user_id": "1458809782341881858",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112149479898169714",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RNfRzwgGZkw2Ss1 我的法图2是艾志恒吧，咋还有偷错图引流的"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 424576,
+        "height": 1280,
+        "media_key": "13_2112148945224998912",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112148945224998912/img/lrtrAX_Q-FqRVaQ0.jpg",
+        "public_metrics": {
+          "view_count": 55396
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112148945224998912/vid/avc1/320x568/hN3Ak_7_SLMY9EV0.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112148945224998912/vid/avc1/480x852/l8NufMcL-cwYWkkE.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112148945224998912/vid/avc1/720x1280/ZM8cP8zkv_0tu2kC.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112148945224998912/pl/Mx7lZJmsyMWaSDTc.m3u8?tag=14"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 296,
+        "media_key": "3_2112149188914061312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_cfyXaIAAK7g-.png",
+        "width": 474
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468567542264664067",
+        "conversation_id": "2112149479898169714",
+        "created_at": "2026-10-20T02:06:33.000Z",
+        "display_text_range": [
+          17,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T03:06:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112364819471090168"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1458809782341881858",
+              "start": 0,
+              "username": "RNfRzwgGZkw2Ss1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112364819471090168",
+        "in_reply_to_user_id": "1458809782341881858",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112149479898169714",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RNfRzwgGZkw2Ss1 我的法图2是艾志恒吧，咋还有偷错图引流的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112148945224998912",
+            "3_2112149188914061312"
+          ]
+        },
+        "author_id": "1458809782341881858",
+        "conversation_id": "2112149479898169714",
+        "created_at": "2026-10-19T11:50:52.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T12:50:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112149479898169714"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 124,
+              "start": 120,
+              "tag": "崔秀彬"
+            },
+            {
+              "end": 130,
+              "start": 125,
+              "tag": "韩国网红"
+            },
+            {
+              "end": 134,
+              "start": 131,
+              "tag": "出轨"
+            },
+            {
+              "end": 144,
+              "start": 135,
+              "tag": "酒店性爱视频曝光"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.cn/AXlYOpg0",
+              "end": 117,
+              "expanded_url": "https://t.cn/AXlYOpg0",
+              "start": 94,
+              "status": 200,
+              "title": "光鸭云盘",
+              "unwound_url": "https://www.guangyapan.com/s/1958066850231382019_asUgHjlmeey1i05X",
+              "url": "https://t.co/knjXxRVut9"
+            },
+            {
+              "display_url": "pic.x.com/5805AA5OUq",
+              "end": 168,
+              "expanded_url": "https://x.com/RNfRzwgGZkw2Ss1/status/2112149479898169714/video/1",
+              "media_key": "13_2112148945224998912",
+              "start": 145,
+              "url": "https://t.co/5805AA5OUq"
+            },
+            {
+              "display_url": "pic.x.com/5805AA5OUq",
+              "end": 168,
+              "expanded_url": "https://x.com/RNfRzwgGZkw2Ss1/status/2112149479898169714/video/1",
+              "media_key": "3_2112149188914061312",
+              "start": 145,
+              "url": "https://t.co/5805AA5OUq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112149479898169714",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2112148945224998912"
+          },
+          {
+            "media_key": "3_2112149188914061312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 197,
+          "impression_count": 63027,
+          "like_count": 410,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 30
+        },
+        "reply_settings": "everyone",
+        "text": "大瓜来了！韩国千万网红崔秀彬出轨多条船，酒店男同性爱视频惊现网络！😲 聊天记录也藏不住了，简直是猛料连连！视频里他与猛男深入互动，专业又狂野，简直嗨翻了！🤩 \n完整链接火速围观⬇️⬇️ \nhttps://t.co/knjXxRVut9\n\n🐒#崔秀彬 #韩国网红 #出轨 #酒店性爱视频曝光 https://t.co/5805AA5OUq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-08T13:06:19.000Z",
+        "description": "不画画了，专心做平面牛马中/ 请叫我小九，我爱你们 / shtwt发布均为库存，积极疗愈中 / 盗图死妈 / 祝各位生活顺利",
+        "id": "1468567542264664067",
+        "is_identity_verified": false,
+        "location": "暗黑螺旋女巫城堡🏰🪄💀",
+        "most_recent_tweet_id": "2112364819471090168",
+        "name": "火星电子女巫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468567542264664067/1678714146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1634950497428971521/J5dGey3U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24938,
+          "following_count": 1051,
+          "like_count": 15084,
+          "listed_count": 39,
+          "media_count": 1637,
+          "tweet_count": 17905
+        },
+        "url": "",
+        "username": "Angelica_zj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-11T14:52:25.000Z",
+        "description": "ロルしかできない",
+        "id": "1458809782341881858",
+        "is_identity_verified": false,
+        "location": "サモリフ",
+        "most_recent_tweet_id": "2112211216622088201",
+        "name": "LiberaStella",
+        "pinned_tweet_id": "1926291585366384878",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047900337407995905/pukzZr30_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 167,
+          "following_count": 158,
+          "like_count": 7658,
+          "listed_count": 2,
+          "media_count": 143,
+          "tweet_count": 3812
+        },
+        "url": "",
+        "username": "RNfRzwgGZkw2Ss1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468567542264664067",
+    "conversation_id": "2118991488877240714",
+    "created_at": "2026-11-07T17:59:45.000Z",
+    "display_text_range": [
+      14,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T18:59:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119127681304523063"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1114119017524891648",
+          "start": 0,
+          "username": "KUYAXIKUYAXI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119127681304523063",
+    "in_reply_to_user_id": "1114119017524891648",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119089135097205153",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KUYAXIKUYAXI 忆往昔hhhhh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2400,
+        "media_key": "3_2119089110656876544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWiEUZgaAAAM6PM.jpg",
+        "width": 1080
+      },
+      {
+        "height": 375,
+        "media_key": "3_2119089126444240897",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWiEVUUaEAEW2QK.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468567542264664067",
+        "conversation_id": "2118991488877240714",
+        "created_at": "2026-11-07T17:59:45.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T18:59:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119127681304523063"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1114119017524891648",
+              "start": 0,
+              "username": "KUYAXIKUYAXI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119127681304523063",
+        "in_reply_to_user_id": "1114119017524891648",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119089135097205153",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KUYAXIKUYAXI 忆往昔hhhhh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119089110656876544",
+            "3_2119089126444240897"
+          ]
+        },
+        "author_id": "1114119017524891648",
+        "conversation_id": "2118991488877240714",
+        "created_at": "2026-11-07T15:26:35.000Z",
+        "display_text_range": [
+          13,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T16:26:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119089135097205153"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1468567542264664067",
+              "start": 0,
+              "username": "Angelica_zj"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oVJ0cpoKeQ",
+              "end": 54,
+              "expanded_url": "https://x.com/KUYAXIKUYAXI/status/2119089135097205153/photo/1",
+              "media_key": "3_2119089110656876544",
+              "start": 31,
+              "url": "https://t.co/oVJ0cpoKeQ"
+            },
+            {
+              "display_url": "pic.x.com/oVJ0cpoKeQ",
+              "end": 54,
+              "expanded_url": "https://x.com/KUYAXIKUYAXI/status/2119089135097205153/photo/1",
+              "media_key": "3_2119089126444240897",
+              "start": 31,
+              "url": "https://t.co/oVJ0cpoKeQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119089135097205153",
+        "in_reply_to_user_id": "1468567542264664067",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119089110656876544"
+          },
+          {
+            "media_key": "3_2119089126444240897"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 87,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118991488877240714",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Angelica_zj 神秘截图（\n呜，，，还有爱礼😢😢😢 https://t.co/oVJ0cpoKeQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-08T13:06:19.000Z",
+        "description": "不画画了，专心做平面牛马中/ 请叫我小九，我爱你们 / shtwt发布均为库存，积极疗愈中 / 盗图死妈 / 祝各位生活顺利",
+        "id": "1468567542264664067",
+        "is_identity_verified": false,
+        "location": "暗黑螺旋女巫城堡🏰🪄💀",
+        "most_recent_tweet_id": "2119127681304523063",
+        "name": "火星电子女巫",
+        "pinned_tweet_id": "1657563635739430912",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468567542264664067/1678714146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1634950497428971521/J5dGey3U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24868,
+          "following_count": 1047,
+          "like_count": 15073,
+          "listed_count": 38,
+          "media_count": 1643,
+          "tweet_count": 17954
+        },
+        "url": "",
+        "username": "Angelica_zj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-04-05T10:54:07.000Z",
+        "description": "对我来说，无痛死去才是最好的祝福。",
+        "id": "1114119017524891648",
+        "is_identity_verified": false,
+        "location": "恶魔岛",
+        "most_recent_tweet_id": "2119089374373744954",
+        "name": "病弱の牢爻（三代目）",
+        "pinned_tweet_id": "1839307765539549408",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1114119017524891648/1765958413",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999487455284854792/vyCVBcTZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 495,
+          "following_count": 152,
+          "like_count": 22542,
+          "listed_count": 2,
+          "media_count": 772,
+          "tweet_count": 12492
+        },
+        "url": "",
+        "username": "KUYAXIKUYAXI",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

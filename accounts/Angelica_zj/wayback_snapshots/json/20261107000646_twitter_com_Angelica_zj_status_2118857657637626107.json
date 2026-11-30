@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468567542264664067",
+    "conversation_id": "2118857657637626107",
+    "created_at": "2026-11-07T00:06:46.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T01:06:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118857657637626107"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xishen9_/statu…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/xishen9_/status/2118395131007242641",
+          "start": 9,
+          "url": "https://t.co/tQ0dLRRgvI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118857657637626107",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118395131007242641",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "助力吸麻寻回互关 https://t.co/tQ0dLRRgvI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1512,
+        "media_key": "3_2118395124988428288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWYNJHbawAAa27s.jpg",
+        "width": 1513
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118395124996841473",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWYNJHdbIAEl0Ha.jpg",
+        "width": 2042
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2118395124988391424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWYNJHbaMAA2Txh.jpg",
+        "width": 1024
+      },
+      {
+        "height": 736,
+        "media_key": "3_2118395124992647168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWYNJHcbIAA20wb.jpg",
+        "width": 736
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468567542264664067",
+        "conversation_id": "2118857657637626107",
+        "created_at": "2026-11-07T00:06:46.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T01:06:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118857657637626107"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xishen9_/statu…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/xishen9_/status/2118395131007242641",
+              "start": 9,
+              "url": "https://t.co/tQ0dLRRgvI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118857657637626107",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118395131007242641",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "助力吸麻寻回互关 https://t.co/tQ0dLRRgvI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118395124988428288",
+            "3_2118395124996841473",
+            "3_2118395124988391424",
+            "3_2118395124992647168"
+          ]
+        },
+        "author_id": "2079600659801010176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2118395131007242641",
+        "created_at": "2026-11-05T17:28:51.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T18:28:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118395131007242641"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oDmg23mIhE",
+              "end": 58,
+              "expanded_url": "https://x.com/XiShen9_/status/2118395131007242641/photo/1",
+              "media_key": "3_2118395124988428288",
+              "start": 35,
+              "url": "https://t.co/oDmg23mIhE"
+            },
+            {
+              "display_url": "pic.x.com/oDmg23mIhE",
+              "end": 58,
+              "expanded_url": "https://x.com/XiShen9_/status/2118395131007242641/photo/1",
+              "media_key": "3_2118395124996841473",
+              "start": 35,
+              "url": "https://t.co/oDmg23mIhE"
+            },
+            {
+              "display_url": "pic.x.com/oDmg23mIhE",
+              "end": 58,
+              "expanded_url": "https://x.com/XiShen9_/status/2118395131007242641/photo/1",
+              "media_key": "3_2118395124988391424",
+              "start": 35,
+              "url": "https://t.co/oDmg23mIhE"
+            },
+            {
+              "display_url": "pic.x.com/oDmg23mIhE",
+              "end": 58,
+              "expanded_url": "https://x.com/XiShen9_/status/2118395131007242641/photo/1",
+              "media_key": "3_2118395124992647168",
+              "start": 35,
+              "url": "https://t.co/oDmg23mIhE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118395131007242641",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118395124988428288"
+          },
+          {
+            "media_key": "3_2118395124996841473"
+          },
+          {
+            "media_key": "3_2118395124988391424"
+          },
+          {
+            "media_key": "3_2118395124992647168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 830,
+          "like_count": 3,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "重生号 转发祝我找回互关 \n昵称吸麻 INTP she/her 天蝎 https://t.co/oDmg23mIhE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-08T13:06:19.000Z",
+        "description": "不画画了，专心做平面牛马中/ 请叫我小九，我爱你们 / shtwt发布均为库存，积极疗愈中 / 盗图死妈 / 祝各位生活顺利",
+        "id": "1468567542264664067",
+        "is_identity_verified": false,
+        "location": "暗黑螺旋女巫城堡🏰🪄💀",
+        "most_recent_tweet_id": "2118857657637626107",
+        "name": "火星电子女巫",
+        "pinned_tweet_id": "1657563635739430912",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468567542264664067/1678714146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1634950497428971521/J5dGey3U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24870,
+          "following_count": 1047,
+          "like_count": 15074,
+          "listed_count": 38,
+          "media_count": 1642,
+          "tweet_count": 17952
+        },
+        "url": "",
+        "username": "Angelica_zj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-21T16:16:23.000Z",
+        "description": "sh acc/ed acc/od acc/22y",
+        "id": "2079600659801010176",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118554741638881639",
+        "name": "Cma",
+        "pinned_tweet_id": "2118395131007242641",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079600659801010176/1784651139",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079601593109164036/wi-mP-aM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34,
+          "following_count": 2,
+          "like_count": 24,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 9
+        },
+        "url": "",
+        "username": "XiShen9_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

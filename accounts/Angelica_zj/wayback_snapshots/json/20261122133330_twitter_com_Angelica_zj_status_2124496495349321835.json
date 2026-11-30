@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468567542264664067",
+    "conversation_id": "2124476665074221277",
+    "created_at": "2026-11-22T13:33:30.000Z",
+    "display_text_range": [
+      12,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T14:33:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124496495349321835"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1904111340316426240",
+          "start": 0,
+          "username": "kokocat9_2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124496495349321835",
+    "in_reply_to_user_id": "1904111340316426240",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124491736508694823",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kokocat9_2 宝宝🥺🥺🥺这个小99怎么又炸号了！msk坏事做尽😭😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468567542264664067",
+        "conversation_id": "2124476665074221277",
+        "created_at": "2026-11-22T13:33:30.000Z",
+        "display_text_range": [
+          12,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T14:33:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124496495349321835"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1904111340316426240",
+              "start": 0,
+              "username": "kokocat9_2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124496495349321835",
+        "in_reply_to_user_id": "1904111340316426240",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124491736508694823",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kokocat9_2 宝宝🥺🥺🥺这个小99怎么又炸号了！msk坏事做尽😭😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904111340316426240",
+        "conversation_id": "2124476665074221277",
+        "created_at": "2026-11-22T13:14:35.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T14:14:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124491736508694823"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1468567542264664067",
+              "start": 0,
+              "username": "Angelica_zj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124491736508694823",
+        "in_reply_to_user_id": "1468567542264664067",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124476665074221277",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Angelica_zj 好萌的小两只"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-08T13:06:19.000Z",
+        "description": "不画画了，专心做平面牛马中/ 请叫我小九，我爱你们 / shtwt发布均为库存，积极疗愈中 / 盗图死妈 / 祝各位生活顺利",
+        "id": "1468567542264664067",
+        "is_identity_verified": false,
+        "location": "暗黑螺旋女巫城堡🏰🪄💀",
+        "most_recent_tweet_id": "2124496495349321835",
+        "name": "火星电子女巫",
+        "pinned_tweet_id": "1657563635739430912",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468567542264664067/1678714146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1634950497428971521/J5dGey3U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24803,
+          "following_count": 1046,
+          "like_count": 15059,
+          "listed_count": 38,
+          "media_count": 1647,
+          "tweet_count": 17996
+        },
+        "url": "",
+        "username": "Angelica_zj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-24T10:02:23.000Z",
+        "description": "我是99 前世@KyuukoQ被举报冻结...互关你们在哪...\n发布的都是旧照\n🚬/od/sh",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 7,
+                "username": "KyuukoQ"
+              }
+            ]
+          }
+        },
+        "id": "1904111340316426240",
+        "is_identity_verified": false,
+        "location": "🚪52",
+        "most_recent_tweet_id": "2124494942970229146",
+        "name": "老鼠国王四世",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904111340316426240/1794887058",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118705631679184896/IgWex0_C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 148,
+          "following_count": 69,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 92
+        },
+        "url": "",
+        "username": "kokocat9_2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

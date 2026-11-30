@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468567542264664067",
+    "conversation_id": "2126601981066395886",
+    "created_at": "2026-11-28T11:08:08.000Z",
+    "display_text_range": [
+      7,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T12:08:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126634240284733758"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "1148710354437808128",
+          "start": 0,
+          "username": "7iBhn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126634240284733758",
+    "in_reply_to_user_id": "1148710354437808128",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126601981066395886",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@7iBhn 好快的进度！"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 29533,
+        "height": 720,
+        "media_key": "13_2126601922908188672",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126601922908188672/img/AU_0-4qMqDb3FOHf.jpg",
+        "public_metrics": {
+          "view_count": 1
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126601922908188672/vid/avc1/480x270/7iX6UbhGNMQDF8m1.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126601922908188672/vid/avc1/640x360/fknk0pLjrb7T0wBU.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126601922908188672/vid/avc1/1280x720/43tPB3kotuh1XL6I.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126601922908188672/pl/Mfu_6k65oFGdHXdN.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468567542264664067",
+        "conversation_id": "2126601981066395886",
+        "created_at": "2026-11-28T11:08:08.000Z",
+        "display_text_range": [
+          7,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T12:08:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126634240284733758"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "1148710354437808128",
+              "start": 0,
+              "username": "7iBhn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126634240284733758",
+        "in_reply_to_user_id": "1148710354437808128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126601981066395886",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@7iBhn 好快的进度！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126601922908188672"
+          ]
+        },
+        "author_id": "1148710354437808128",
+        "conversation_id": "2126601981066395886",
+        "created_at": "2026-11-28T08:59:57.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T09:59:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126601981066395886"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XOl8GSRpIN",
+              "end": 28,
+              "expanded_url": "https://x.com/7iBhn/status/2126601981066395886/video/1",
+              "media_key": "13_2126601922908188672",
+              "start": 5,
+              "url": "https://t.co/XOl8GSRpIN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126601981066395886",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2126601922908188672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "打网球呢 https://t.co/XOl8GSRpIN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-08T13:06:19.000Z",
+        "description": "不画画了，专心做平面牛马中/ 请叫我小九，我爱你们 / shtwt发布均为库存，积极疗愈中 / 盗图死妈 / 祝各位生活顺利",
+        "id": "1468567542264664067",
+        "is_identity_verified": false,
+        "location": "暗黑螺旋女巫城堡🏰🪄💀",
+        "most_recent_tweet_id": "2126634240284733758",
+        "name": "火星电子女巫",
+        "pinned_tweet_id": "1657563635739430912",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468567542264664067/1678714146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1634950497428971521/J5dGey3U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24814,
+          "following_count": 1048,
+          "like_count": 15074,
+          "listed_count": 38,
+          "media_count": 1652,
+          "tweet_count": 18025
+        },
+        "url": "",
+        "username": "Angelica_zj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-07-09T21:47:45.000Z",
+        "description": "另一个号：@Pdld_12",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 5,
+                "username": "Pdld_12"
+              }
+            ]
+          }
+        },
+        "id": "1148710354437808128",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2126601981066395886",
+        "name": "Pakesama.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1148710354437808128/1792950424",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004511882712059904/JGA7CHhC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 10,
+          "like_count": 2277,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 196
+        },
+        "url": "",
+        "username": "7iBhn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

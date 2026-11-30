@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468567542264664067",
+    "conversation_id": "2114014605525803377",
+    "created_at": "2026-10-26T09:46:53.000Z",
+    "display_text_range": [
+      12,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T10:46:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114654994318418067"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1759886349308698624",
+          "start": 0,
+          "username": "Niaohai345"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114654994318418067",
+    "in_reply_to_user_id": "1759886349308698624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114654463869014284",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Niaohai345 www谢谢老大！是搞日系的好朋友帮我搭的嘿嘿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468567542264664067",
+        "conversation_id": "2114014605525803377",
+        "created_at": "2026-10-26T09:46:53.000Z",
+        "display_text_range": [
+          12,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T10:46:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114654994318418067"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1759886349308698624",
+              "start": 0,
+              "username": "Niaohai345"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114654994318418067",
+        "in_reply_to_user_id": "1759886349308698624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114654463869014284",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Niaohai345 www谢谢老大！是搞日系的好朋友帮我搭的嘿嘿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1759886349308698624",
+        "conversation_id": "2114014605525803377",
+        "created_at": "2026-10-26T09:44:47.000Z",
+        "display_text_range": [
+          13,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T10:44:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114654463869014284"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1468567542264664067",
+              "start": 0,
+              "username": "Angelica_zj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114654463869014284",
+        "in_reply_to_user_id": "1468567542264664067",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114014605525803377",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Angelica_zj 好会搭配！！！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-08T13:06:19.000Z",
+        "description": "不画画了，专心做平面牛马中/ 请叫我小九，我爱你们 / shtwt发布均为库存，积极疗愈中 / 盗图死妈 / 祝各位生活顺利",
+        "id": "1468567542264664067",
+        "is_identity_verified": false,
+        "location": "暗黑螺旋女巫城堡🏰🪄💀",
+        "most_recent_tweet_id": "2114654994318418067",
+        "name": "火星电子女巫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468567542264664067/1678714146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1634950497428971521/J5dGey3U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24912,
+          "following_count": 1049,
+          "like_count": 15077,
+          "listed_count": 38,
+          "media_count": 1642,
+          "tweet_count": 17913
+        },
+        "url": "",
+        "username": "Angelica_zj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-20T10:23:22.000Z",
+        "description": "= 三文鱼🍣吃饭bot，碎碎念bot。号主很单机，成分很复杂，随便发点什么。",
+        "id": "1759886349308698624",
+        "is_identity_verified": false,
+        "location": "鲑坝",
+        "most_recent_tweet_id": "2114654463869014284",
+        "name": "好喜欢鲑鱼",
+        "pinned_tweet_id": "1966803623238680774",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1759886349308698624/1788500418",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110310235764383744/J41JjAsB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 165,
+          "like_count": 1528,
+          "listed_count": 1,
+          "media_count": 199,
+          "tweet_count": 887
+        },
+        "url": "",
+        "username": "Niaohai345",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
