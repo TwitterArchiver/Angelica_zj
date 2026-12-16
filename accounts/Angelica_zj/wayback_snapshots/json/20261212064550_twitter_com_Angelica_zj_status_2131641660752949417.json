@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468567542264664067",
+    "conversation_id": "2131459907660702040",
+    "created_at": "2026-12-12T06:45:50.000Z",
+    "display_text_range": [
+      10,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T07:45:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131641660752949417"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1582615821326888961",
+          "start": 0,
+          "username": "AZiKiDa1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131641660752949417",
+    "in_reply_to_user_id": "1582615821326888961",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131489092756197415",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AZiKiDa1 原来是这样😱😱😱😱涨知识了…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468567542264664067",
+        "conversation_id": "2131459907660702040",
+        "created_at": "2026-12-12T06:45:50.000Z",
+        "display_text_range": [
+          10,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T07:45:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131641660752949417"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1582615821326888961",
+              "start": 0,
+              "username": "AZiKiDa1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131641660752949417",
+        "in_reply_to_user_id": "1582615821326888961",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131489092756197415",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AZiKiDa1 原来是这样😱😱😱😱涨知识了…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1582615821326888961",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+              "id": "1552291412820893697",
+              "name": "Education Business"
+            }
+          }
+        ],
+        "conversation_id": "2131459907660702040",
+        "created_at": "2026-12-11T20:39:35.000Z",
+        "display_text_range": [
+          13,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T21:39:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131489092756197415"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1468567542264664067",
+              "start": 0,
+              "username": "Angelica_zj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131489092756197415",
+        "in_reply_to_user_id": "1468567542264664067",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 63,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131459907660702040",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Angelica_zj 现在大部分这种学校都是要实时监控连接公安的（当然跟豫章书院一样的肯定有，毕竟是别人的地盘）\n另一方面，如果在抖音上投广这种，有戒网瘾，行为矫正，厌学教育这种宣传字眼都会被处罚的很严重来着"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-08T13:06:19.000Z",
+        "description": "不画画了，专心做平面牛马中/ 请叫我小九，我爱你们 / shtwt发布均为库存，积极疗愈中 / 盗图死妈 / 祝各位生活顺利",
+        "id": "1468567542264664067",
+        "is_identity_verified": false,
+        "location": "暗黑螺旋女巫城堡🏰🪄💀",
+        "most_recent_tweet_id": "2131641660752949417",
+        "name": "火星电子女巫",
+        "pinned_tweet_id": "1657563635739430912",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468567542264664067/1678714146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1634950497428971521/J5dGey3U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24761,
+          "following_count": 1043,
+          "like_count": 15088,
+          "listed_count": 37,
+          "media_count": 1659,
+          "tweet_count": 18064
+        },
+        "url": "",
+        "username": "Angelica_zj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-19T06:13:17.000Z",
+        "description": "我真不是初中小孩了我操啊，别再问我多大了，我都二十了捏马的",
+        "id": "1582615821326888961",
+        "is_identity_verified": false,
+        "location": "大概大概国内吧hh",
+        "most_recent_tweet_id": "2131489092756197415",
+        "name": "现在想吃关东煮",
+        "pinned_tweet_id": "2001400313312649429",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1582615821326888961/1790253708",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108630500755853312/G0iWH-56_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2176,
+          "following_count": 896,
+          "like_count": 7766,
+          "listed_count": 7,
+          "media_count": 79,
+          "tweet_count": 1058
+        },
+        "url": "",
+        "username": "AZiKiDa1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1468567542264664067",
+    "conversation_id": "2132166227657368022",
+    "created_at": "2026-12-14T12:05:40.000Z",
+    "display_text_range": [
+      12,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T13:05:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132446926205530483"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "980676817567625216",
+          "start": 0,
+          "username": "GuwonanyiN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132446926205530483",
+    "in_reply_to_user_id": "980676817567625216",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132231203487207711",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GuwonanyiN 素"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468567542264664067",
+        "conversation_id": "2132166227657368022",
+        "created_at": "2026-12-14T12:05:40.000Z",
+        "display_text_range": [
+          12,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T13:05:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132446926205530483"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "980676817567625216",
+              "start": 0,
+              "username": "GuwonanyiN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132446926205530483",
+        "in_reply_to_user_id": "980676817567625216",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132231203487207711",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GuwonanyiN 素"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "980676817567625216",
+        "conversation_id": "2132166227657368022",
+        "created_at": "2026-12-13T21:48:28.000Z",
+        "display_text_range": [
+          13,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T22:48:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132231203487207711"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1468567542264664067",
+              "start": 0,
+              "username": "Angelica_zj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132231203487207711",
+        "in_reply_to_user_id": "1468567542264664067",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 26,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132166227657368022",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Angelica_zj 好像有点压扁了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-12-08T13:06:19.000Z",
+        "description": "不画画了，专心做平面牛马中/ 请叫我小九，我爱你们 / shtwt发布均为库存，积极疗愈中 / 盗图死妈 / 祝各位生活顺利",
+        "id": "1468567542264664067",
+        "is_identity_verified": false,
+        "location": "暗黑螺旋女巫城堡🏰🪄💀",
+        "most_recent_tweet_id": "2132446926205530483",
+        "name": "火星电子女巫",
+        "pinned_tweet_id": "1657563635739430912",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468567542264664067/1678714146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1634950497428971521/J5dGey3U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24760,
+          "following_count": 1043,
+          "like_count": 15081,
+          "listed_count": 37,
+          "media_count": 1660,
+          "tweet_count": 18068
+        },
+        "url": "",
+        "username": "Angelica_zj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-04-02T05:22:28.000Z",
+        "description": "宅💥/纯爱/足控/馋美好的肉体👅 🎮光遇/蛋仔/洲/铲/吃鸡/永劫/屁股先锋",
+        "id": "980676817567625216",
+        "is_identity_verified": false,
+        "location": "💕gz",
+        "most_recent_tweet_id": "2132239100648599791",
+        "name": "GG🚼",
+        "pinned_tweet_id": "1512716609562951680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/980676817567625216/1522698755",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1661139847241760768/6abnCGXe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 149,
+          "following_count": 2575,
+          "like_count": 1650,
+          "listed_count": 2,
+          "media_count": 365,
+          "tweet_count": 11474
+        },
+        "url": "",
+        "username": "GuwonanyiN",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
